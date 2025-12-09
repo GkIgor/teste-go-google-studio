@@ -1,0 +1,5 @@
+{
+  "name": "FlexPortfolio",
+  "description": "A fully customizable, clean-design portfolio builder with a public resume-style view and a comprehensive admin panel using Firebase.",
+  "requestFramePermissions": []
+}
